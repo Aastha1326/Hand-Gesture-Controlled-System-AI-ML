@@ -8,7 +8,7 @@ An AI-powered computer vision application that enables users to control their co
 
 - 🖱️ Cursor Movement using hand gestures
 - 👆 Left Click
-- 👉 Right Click=
+- 👉 Right Click
 - 🔄 Scrolling
 - 📸 Take Screenshots
 - 🔆 Brightness Control
@@ -32,7 +32,6 @@ An AI-powered computer vision application that enables users to control their co
 
 ## 📂 Project Structure
 
-```text
 Hand-Gesture-Controlled-System-AI-ML/
 │
 ├── main.py
@@ -54,7 +53,7 @@ Hand-Gesture-Controlled-System-AI-ML/
 │   └── images
 │
 └── README.md
-```
+
 
 ---
 
@@ -109,27 +108,25 @@ Hand-Gesture-Controlled-System-AI-ML/
 
 Clone the repository:
 
-```bash
+
 git clone https://github.com/Aastha1326/Hand-Gesture-Controlled-System-AI-ML.git
-```
+
 
 Navigate to the project folder:
 
-```bash
+
 cd Hand-Gesture-Controlled-System-AI-ML
-```
+
 
 Install dependencies:
 
-```bash
+
 pip install -r requirements.txt
-```
 
 Run the application:
 
-```bash
-python main.py
-```
+
+python main.py=
 
 ---
 
